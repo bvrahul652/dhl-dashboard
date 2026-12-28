@@ -13,7 +13,7 @@ Questions (KPIs)
 • How are sales split across product categories?
 • What is the customer retention rate?
 • Who contributes more to sales: men or women?
-• Dashboard Interaction 
+• Dashboard Interaction https://github.com/bvrahul652/dhl-dashboard/blob/main/Decathlon_excel%20project.pdf
 
 Process
 • Checked the data for missing values and anomalies, and fixed them.
